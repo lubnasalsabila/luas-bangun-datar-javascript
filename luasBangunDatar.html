@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hitung Luas Bangun Datar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .opsi { display: none; }
+    input[type="radio"]:checked + label + .opsi { display: block; }
+  </style>
+</head>
+<body class="bg-success d-flex justify-content-center align-items-center vh-100">
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-5">
+        <div class="card shadow-lg border-0 rounded-4">
+          <div class="card-body">
+            <h4 class="card-title text-center mb-4">Menghitung Luas Bangun Datar</h4>
+
+            <!-- Radio Options -->
+            <div>
+
+              <!-- Luas Lingkaran -->
+              <input type="radio" name="bangun" id="lingkaran" class="d-none">
+              <label for="lingkaran" class="btn btn-outline-success w-100 mb-2">Luas Lingkaran</label>
+              <div class="opsi">
+                <div class="mb-3">
+                  <label for="jariJari" class="form-label">Isi jari-jari lingkaran</label>
+                  <input type="number" class="form-control" id="jariJari" placeholder="Masukkan jari-jari">
+                  <p id="hasilLingkaran"></p>
+                  <button class="btn btn-success w-100 mt-3" onclick="luasLingkaran()">Hitung</button>
+                </div>
+              </div>
+
+              <!-- Luas Segitiga -->
+              <input type="radio" name="bangun" id="segitiga" class="d-none">
+              <label for="segitiga" class="btn btn-outline-success w-100 mb-2">Luas Segitiga</label>
+              <div class="opsi mb-3">
+                <div class="mb-3">
+                  <label for="alasSegitiga" class="form-label">Isi alas segitiga</label>
+                  <input type="number" class="form-control" id="alasSegitiga" placeholder="Masukkan alas">
+                </div>
+                <div class="mb-3">
+                  <label for="tinggiSegitiga" class="form-label">Isi tinggi segitiga</label>
+                  <input type="number" class="form-control" id="tinggiSegitiga" placeholder="Masukkan tinggi">
+                </div>
+                  <p id="hasilSegitiga"></p>
+                  <button class="btn btn-success w-100 mt-3" onclick="luasSegitiga()">Hitung</button>
+              </div>
+
+              <!-- Luas Persegi Panjang -->
+              <input type="radio" name="bangun" id="persegip" class="d-none">
+              <label for="persegip" class="btn btn-outline-success w-100 mb-2">Luas Persegi Panjang</label>
+              <div class="opsi mb-3">
+                <div class="mb-3">
+                  <label for="panjangPersegip" class="form-label">Isi panjang persegi panjang</label>
+                  <input type="number" class="form-control" id="panjangPersegip" placeholder="Masukkan panjang">
+                </div>
+                <div class="mb-3">
+                  <label for="lebarPersegip" class="form-label">Isi lebar persegi panjang</label>
+                  <input type="number" class="form-control" id="lebarPersegip" placeholder="Masukkan lebar">
+                </div>
+                  <p id="hasilPersegiP"></p>
+                  <button class="btn btn-success w-100 mt-3" onclick="luasPersegiP()">Hitung</button>
+              </div>
+
+              <!-- Luas Jajar Genjang -->
+              <input type="radio" name="bangun" id="jajar" class="d-none">
+              <label for="jajar" class="btn btn-outline-success w-100 mb-2">Luas Jajar Genjang</label>
+              <div class="opsi">
+                <div class="mb-3">
+                  <label for="alasJajar" class="form-label">Isi alas jajar genjang</label>
+                  <input type="number" class="form-control" id="alasJajar" placeholder="Masukkan alas">
+                </div>
+                <div class="mb-3">
+                  <label for="tinggiJajar" class="form-label">Isi tinggi jajar genjang</label>
+                  <input type="number" class="form-control" id="tinggiJajar" placeholder="Masukkan tinggi">
+                </div>
+                  <p id="hasilJajar"></p>
+                  <button class="btn btn-success w-100 mt-3" onclick="luasJajarGenjang()">Hitung</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script src="luasBangunDatar.js" ></script>
+
+</body>
+</html>
